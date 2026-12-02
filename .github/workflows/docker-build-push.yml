@@ -65,7 +65,6 @@ deploy:
         SHA: ${{ needs.build-and-push.outputs.sha_short }}
         DOCKER_USER: ${{ secrets.DOCKERHUB_USERNAME }}
       run: |
-          run: |
           mkdir -p ~/app/deploy
           curl -o ~/app/deploy/docker-compose.yml https://raw.githubusercontent.com/innoetech-dev/my-full-stack-docker-app/refs/heads/feature/pipeline/ci_docker-compose.yml
           cd ~/app/deploy
